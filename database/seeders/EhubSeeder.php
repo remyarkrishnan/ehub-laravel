@@ -75,7 +75,6 @@ class EhubSeeder extends Seeder
             'recipient1' => 'enquiries@ehub.events',
             'recipient2' => 'adarsh7013a@gmail.com',
             'recipient3' => 'operations@ehub.events',
-            'developedBy' => 'Qubit Codes',
         ];
 
         foreach ($generalSettings as $key => $val) {

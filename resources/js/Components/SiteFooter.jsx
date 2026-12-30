@@ -156,9 +156,6 @@ export default function SiteFooter({ settings = {}, currentPage = 'home', onToas
                     <div>
                         &copy; 2026 <strong>Eventure Hub</strong> (ehub.events). All Rights Reserved.
                     </div>
-                    <div className="agency-credit">
-                        Designed and developed by <strong>{settings.developedBy || 'Qubit Codes'}</strong>
-                    </div>
                 </div>
             </div>
         </footer>

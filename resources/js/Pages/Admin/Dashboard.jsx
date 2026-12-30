@@ -384,12 +384,6 @@ export default function Dashboard({
                                 <span>General Settings</span>
                             </div>
                         </div>
-
-                        <div className="sidebar-footer">
-                            Designed &amp; Developed by
-                            <br />
-                            <strong>{settings.developedBy || 'Qubit Codes'}</strong> &middot; Laravel + Inertia
-                        </div>
                     </aside>
 
                     {/* Main Content */}
