@@ -2,8 +2,8 @@ import { Head, Link, useForm } from '@inertiajs/react';
 
 export default function Login() {
     const { data, setData, post, processing, errors } = useForm({
-        email: 'admin@ehub.events',
-        password: 'password',
+        email: '',
+        password: '',
         remember: true,
     });
 
@@ -115,22 +115,6 @@ export default function Login() {
                             <i className="fas fa-shield-halved" /> {processing ? 'Signing In...' : 'Enter Admin Suite'}
                         </button>
                     </form>
-
-                    <div
-                        style={{
-                            marginTop: '20px',
-                            padding: '12px 14px',
-                            background: 'rgba(45, 212, 191, 0.08)',
-                            border: '1px solid rgba(45, 212, 191, 0.2)',
-                            borderRadius: '10px',
-                            fontSize: '0.8rem',
-                            color: 'var(--admin-text-muted)',
-                        }}
-                    >
-                        <strong style={{ color: 'var(--admin-primary)' }}>Seeded Demo Credentials:</strong>
-                        <div>Email: <code>admin@ehub.events</code></div>
-                        <div>Password: <code>password</code></div>
-                    </div>
                 </div>
             </div>
         </>
